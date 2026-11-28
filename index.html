@@ -1,42 +1,294 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Sanket Landage | Portfolio</title>
-    
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    
-<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2>Sanket.</h2>
 
-    <h1>Hi, I'm Sanket Landage 👋</h1>
+            <ul>
+                 <li><a href="#home">Home</a></li>
+                 <li><a href="#about">About</a></li>
+                 <li><a href="#projects">Projects</a></li>
+                 <li><a href="#skills">Skills</a></li>
+                 <li><a href="#contact">Contact</a></li>
 
-    <h2>Computer Science & Business System Student</h2>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home">
+
+        <div class="hero-badge">
+            ● Open to Internship Opportunities
+        </div>
+
+        <h1>Hi, I'm Sanket Landage 👋</h1>
+
+        <h2>Web Developer & Aspiring Data Analyst</h2>
+
+        <p>
+            I am a third-year B.Tech CSBS student
+            passionate about building websites
+            and analyzing data.
+        </p>
+
+        <button onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+            View My Projects
+        </button>
+
+    </section>
+
+<!-- About Section -->
+<section id="about">
+
+    <h2>About Me</h2>
 
     <p>
-        I am a third-year B.Tech student at
+        I am a third-year B.Tech student pursuing
+        Computer Science and Business Systems at
         Bharati Vidyapeeth College of Engineering, Pune.
+
         I am interested in Web Development and Data Analytics.
+        I enjoy learning new technologies and building
+        practical projects that solve real-world problems.
     </p>
 
-    <h3>My Career Interests</h3>
+</section>
 
-    <ul>
-        <li>Frontend Web Development</li>
-        <li>Data Analytics</li>
-        <li>Building Real-World Projects</li>
-    </ul>
+<!-- Education Section -->
+<section id="education">
 
-    <button>View My Projects</button>
+    <h2>Education</h2>
 
-</body>
+    <div class="education-card">
+
+        <h3>B.Tech – Computer Science & Business Systems</h3>
+
+        <p>Bharati Vidyapeeth College of Engineering, Pune</p>
+
+        <p>2024 – 2028</p>
+
+        <p>Current Year: Third Year | CGPA: 7.48</p>
+
+    </div>
+
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>Web Development</h3>
+            <p>HTML</p>
+            <p>CSS</p>
+            <p>JavaScript</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Programming</h3>
+            <p>Python</p>
+            <p>C</p>
+            <p>C++</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Tools & Technologies</h3>
+            <p>Git & GitHub</p>
+            <p>VS Code</p>
+            <p>Streamlit</p>
+            <p>Power BI</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="projects-container">
+
+        <!-- Project 1 -->
+        <div class="project-card">
+            <h3>Smart Canteen Tracker</h3>
+
+            <p>
+                A Python-based application to track canteen sales,
+                profits, leftovers and daily reports.
+            </p>
+
+            <p class="tech-stack">Python | Streamlit | JSON</p>
+
+            <a href="https://github.com/sanketlandge767-rgb/smart-canteen-tracker" target="_blank">
+                View on GitHub →
+            </a>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+            <h3>TimeTrack Rail</h3>
+
+            <p>
+                A railway journey planning platform that helps users
+                find trains based on their required arrival time.
+            </p>
+
+            <p class="tech-stack">HTML | CSS | JavaScript | Flask</p>
+
+            <a href="https://time-track-rail.vercel.app/" target="_blank">
+                Live Demo →
+            </a>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+            <h3>CampusConnect</h3>
+
+            <p>
+                A campus management platform featuring attendance,
+                fee payment, timetable and events.
+            </p>
+
+            <p class="tech-stack">Frontend | UI/UX | Web Development</p>
+
+            <a href="https://campusconnect-eqri.onrender.com" target="_blank">
+                Live Demo →
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Experience Section -->
+<section id="experience">
+
+    <h2>Internship Experience</h2>
+
+    <div class="experience-card">
+
+        <h3>Power BI Intern</h3>
+        <p class="company">Imarticus Learning</p>
+        <p>Currently learning data cleaning, dashboard development and data visualization using Power BI.</p>
+        <span>Ongoing</span>
+
+    </div>
+
+    <div class="experience-card">
+
+        <h3>Cyber Security Intern</h3>
+        <p class="company">Soft Nexis Technology</p>
+        <p>Gained introductory exposure to cybersecurity fundamentals, common threats and preventive practices.</p>
+        <span>May 2026</span>
+
+    </div>
+
+</section>
+
+<!-- Certifications Section -->
+<section id="certifications">
+
+    <h2>Certifications & Achievements</h2>
+
+    <div class="certificates-container">
+
+        <div class="certificate-card">
+            <h3>Python for Machine Learning</h3>
+            <p>BVDU / EduPyramids / SINE, IIT Bombay</p>
+            <span>Score: 96%</span>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Web Development Fundamentals</h3>
+            <p>IBM SkillsBuild</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>JavaScript for Beginners</h3>
+            <p>Simplilearn</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Java Basic</h3>
+            <p>HackerRank</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>GenAI Powered Data Analytics</h3>
+            <p>TCS iON Job Simulation</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Data Visualisation</h3>
+            <p>Forage</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+
+    <h2>Let's Connect</h2>
+
+    <p>
+        Have an opportunity or project in mind?
+        Feel free to contact me.
+    </p>
+
+    <div class="contact-links">
+
+        <a href="mailto:sanketlandge76@gmail.com">
+            Email Me
+        </a>
+
+        <a href="https://www.linkedin.com/in/sanket-landage-6a71523a9" target="_blank">
+            LinkedIn
+        </a>
+
+        <a href="https://github.com/sanketlandge767-rgb" target="_blank">
+            GitHub
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    <h3>Sanket.</h3>
+
+    <p>Building skills. Creating projects. Growing every day.</p>
+
+    <p class="copyright">
+        © 2026 Sanket Landage. All Rights Reserved.
+    </p>
+
+</footer>
 
 
-    
 
 </body>
 </html>
