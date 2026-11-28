@@ -1,0 +1,51 @@
+
+/* Whole website */
+body {
+    background-color: #0b1020;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Main heading */
+h1 {
+    color: #60a5fa;
+    font-size: 42px;
+}
+
+/* Subheadings */
+h2, h3 {
+    color: #c4b5fd;
+}
+
+/* Paragraph */
+p {
+    color: #cbd5e1;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* List */
+li {
+    margin-bottom: 12px;
+    color: #e2e8f0;
+}
+
+/* Button */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
